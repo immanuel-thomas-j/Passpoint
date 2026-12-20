@@ -379,7 +379,7 @@ create policy "Admins manage workshops" on public.workshops
 create policy "Students see own passes; staff see all" on public.passes
   for select using (
     public.current_user_role() in ('admin', 'volunteer')
-    or student_email = (select email from auth.users where id = auth.uid())
+    or lower(student_email) = lower(coalesce(auth.jwt() ->> 'email', ''))
   );
 create policy "Staff can issue passes" on public.passes
   for insert with check (public.current_user_role() in ('admin', 'volunteer'));

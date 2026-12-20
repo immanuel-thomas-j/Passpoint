@@ -50,5 +50,6 @@ create policy "Users can insert own profile" on public.profiles
 drop policy if exists "Students can self-register own pass" on public.passes;
 create policy "Students can self-register own pass" on public.passes
   for insert with check (
-    student_email = (select email from auth.users where id = auth.uid())
+    auth.uid() is not null
+    and lower(student_email) = lower(coalesce(auth.jwt() ->> 'email', ''))
   );
