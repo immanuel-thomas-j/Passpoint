@@ -1,0 +1,17 @@
+{
+  "name": "PassPoint — Campus Event Pass & Check-In Desk",
+  "short_name": "PassPoint",
+  "description": "Offline-first campus event pass issuance and QR check-in desk.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e1b4b",
+  "icons": [
+    {
+      "src": "/passpoint-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
