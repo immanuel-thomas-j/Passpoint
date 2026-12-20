@@ -572,9 +572,9 @@ export const Layout: React.FC = () => {
             <div className="flex-1">
               <motion.div
                 key={location.pathname}
-                initial={{ opacity: 0, y: 6 }}
+                initial={false}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.18, ease: 'easeOut' }}
+                transition={{ duration: 0.16, ease: 'easeOut' }}
               >
                 <Outlet />
               </motion.div>

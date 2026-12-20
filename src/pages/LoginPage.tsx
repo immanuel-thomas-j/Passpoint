@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { Link, Navigate, useNavigate, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft,
   GraduationCap,
@@ -79,11 +79,9 @@ export const LoginPage: React.FC = () => {
     }
   }, [initialRoleParam]);
 
-  useEffect(() => {
-    if (isAuthenticated) {
-      navigate(ROLE_DEST[user.role], { replace: true });
-    }
-  }, [isAuthenticated, user.role, navigate]);
+  if (isAuthenticated) {
+    return <Navigate to={ROLE_DEST[user.role]} replace />;
+  }
 
   const handleDemoLogin = () => {
     const meta = ROLE_META[selectedRole];
