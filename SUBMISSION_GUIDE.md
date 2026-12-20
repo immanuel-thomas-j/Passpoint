@@ -6,10 +6,10 @@
 
 | Field | Your Details |
 | --- | --- |
-| Participant / Team Name | [Enter your Name or Team Name] |
-| Unstop Registered Email | [Enter registered email ID] |
-| Live Prototype Link | [Paste Cloudflare Pages `*.pages.dev` URL] |
-| Public GitHub Repository | [Paste public GitHub repo URL] |
+| Participant / Team Name | Immanuel Thomas J |
+| Unstop Registered Email | immanuelthomasj10@gmail.com |
+| Live Prototype Link | https://passpoint-phi.vercel.app/ |
+| Public GitHub Repository | https://github.com/immanuel-thomas-j/Passpoint |
 | 90-Second Demo Video Link | [Paste Unlisted YouTube or public Google Drive link] |
 
 ## 2. Your Assumptions (5 Bullet Points)

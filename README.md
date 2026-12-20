@@ -16,18 +16,18 @@
 **One pass. Every entry. Even offline.**  
 Web Crypto QR Tokens · Camera & Manual Door Scanning · Atomic Duplicate Blocking · Durable IndexedDB Queue · Multi-Gate Conflict Resolution · Role-Based Access
 
-[GitHub Repository](https://github.com/immanuel-thomas-j/Passpoint) · [Setup & Deployment](./CLOUDFLARE_DEPLOYMENT.md) · [Free-Tier Audit](./FREE_TIER_GUIDE.md) · [LinkedIn (Immanuel Thomas J)](https://www.linkedin.com/in/immanuel-thomas-j/)
+[Live App](https://passpoint-phi.vercel.app) · [GitHub Repository](https://github.com/immanuel-thomas-j/Passpoint) · [Setup & Deployment](./CLOUDFLARE_DEPLOYMENT.md) · [Free-Tier Audit](./FREE_TIER_GUIDE.md) · [LinkedIn (Immanuel Thomas J)](https://www.linkedin.com/in/immanuel-thomas-j/)
 
 </div>
 
 ---
 
-## Repository Access & QR Code
+## Live Access & QR Codes
 
-| GitHub Repository | Architecture |
+| Live Vercel App | GitHub Repository |
 |---|---|
-| <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://github.com/immanuel-thomas-j/Passpoint" alt="PassPoint GitHub Repo QR" width="140" /> | **Static SPA + Supabase Free ($0/mo)**<br/>Cloudflare Pages (`dist/` + `_redirects`)<br/>Supabase PostgreSQL + Auth + RLS + Realtime<br/>Browser-native IndexedDB + Service Worker (`sw.js`) |
-| **[github.com/immanuel-thomas-j/Passpoint](https://github.com/immanuel-thomas-j/Passpoint)** | **Author:** [Immanuel Thomas J](https://www.linkedin.com/in/immanuel-thomas-j/) |
+| <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://passpoint-phi.vercel.app" alt="PassPoint Live App QR" width="140" /> | <img src="https://api.qrserver.com/v1/create-qr-code/?size=140x140&data=https://github.com/immanuel-thomas-j/Passpoint" alt="PassPoint GitHub Repo QR" width="140" /> |
+| **[passpoint-phi.vercel.app](https://passpoint-phi.vercel.app)** | **[github.com/immanuel-thomas-j/Passpoint](https://github.com/immanuel-thomas-j/Passpoint)** |
 
 ---
 
